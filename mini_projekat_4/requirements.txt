@@ -1,0 +1,5 @@
+numpy
+numba
+dask
+matplotlib
+pytest
